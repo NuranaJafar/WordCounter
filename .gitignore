@@ -1,0 +1,36 @@
+# Git ignore file
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+target/
+build/
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Build
+bin/
+out/
+dist/
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local

@@ -1,0 +1,3 @@
+This is a test file for the word counter application.
+Feel free to use this file to test the counting functionality.
+The application will analyze the word frequency and generate statistics.

@@ -1,0 +1,4 @@
+The quick brown fox jumps over the lazy dog. This pangram contains every letter of the alphabet.
+Word counting is a fundamental task in text processing and natural language analysis.
+Java is a versatile programming language used for building robust and scalable applications.
+The Word Counter application demonstrates core programming concepts and design patterns.
